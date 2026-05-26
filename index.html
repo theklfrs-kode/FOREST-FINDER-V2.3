@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FOREST FINDER</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header>
+      <p class="strap">GARIBALDI RED LOCATION DEVICE</p>
+      <h1>FOREST FINDER</h1>
+      <p class="intro">Find the distance and live direction to The City Ground.</p>
+    </header>
+
+    <main>
+      <section class="finder-card">
+        <div class="target-label">THE CITY GROUND</div>
+
+        <div class="compass-wrap">
+          <div class="ring">
+
+            <div class="dot top"></div>
+            <div class="dot right"></div>
+            <div class="dot bottom"></div>
+            <div class="dot left"></div>
+
+            <div id="star" class="star">★</div>
+            <div class="football">⚽</div>
+
+          </div>
+        </div>
+
+        <div id="directionText" class="direction">Waiting for location…</div>
+
+        <div class="distance-grid">
+          <div>
+            <span class="distance-label">Miles</span>
+            <strong id="miles">—</strong>
+          </div>
+          <div>
+            <span class="distance-label">Yards</span>
+            <strong id="yards">—</strong>
+          </div>
+        </div>
+
+        <button id="locateBtn">FIND THE GROUND</button>
+        <button id="compassBtn" class="secondary">ENABLE LIVE PHONE COMPASS</button>
+
+        <p id="status" class="status">Tap FIND THE GROUND and allow GPS access.</p>
+      </section>
+
+      <section class="info-card">
+        <h2>How it works</h2>
+        <p>The red star shows the direction of The City Ground relative to the way you are facing.</p>
+        <p>Turn with your phone until the star reaches the top.</p>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
